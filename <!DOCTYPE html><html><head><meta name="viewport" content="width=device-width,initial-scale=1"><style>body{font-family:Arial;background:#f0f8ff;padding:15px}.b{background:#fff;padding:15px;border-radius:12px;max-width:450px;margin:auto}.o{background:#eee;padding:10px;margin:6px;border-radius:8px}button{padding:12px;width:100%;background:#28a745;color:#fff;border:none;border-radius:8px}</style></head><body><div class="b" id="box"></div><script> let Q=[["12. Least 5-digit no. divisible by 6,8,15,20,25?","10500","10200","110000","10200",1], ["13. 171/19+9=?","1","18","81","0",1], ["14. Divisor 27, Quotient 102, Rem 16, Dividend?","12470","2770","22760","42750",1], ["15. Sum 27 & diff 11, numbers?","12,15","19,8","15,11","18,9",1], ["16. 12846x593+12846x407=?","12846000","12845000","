@@ -1,6 +1,0 @@
-<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{font-family:Arial;background:#f0f8ff;padding:15px}.b{background:#fff;padding:15px;border-radius:12px;max-width:450px;margin:auto}.o{background:#eee;padding:10px;margin:6px;border-radius:8px}button{padding:12px;width:100%;background:#28a745;color:#fff;border:none;border-radius:8px}</style></head><body><div class="b" id="box"></div><script>
-let Q=[["12. Least 5-digit no. divisible by 6,8,15,20,25?","10500","10200","110000","10200",1],
-["13. 171/19+9=?","1","18","81","0",1],
-["14. Divisor 27, Quotient 102, Rem 16, Dividend?","12470","2770","22760","42750",1],
-["15. Sum 27 & diff 11, numbers?","12,15","19,8","15,11","18,9",1],
-["16. 12846x593+12846x407=?","12846000","12845000","
